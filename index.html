@@ -44,39 +44,41 @@ window.MENU = {
   "radius": 20
  },
  "categories": [
-  {
-   "name": "القهوة",
-   "kicker": "Portofino",
-   "sub": "",
-   "theme": {
-    "bg": "#1B1710",
-    "ink": "#F4EBDA",
-    "muted": "#BBA880",
-    "accent": "#D1A85C",
-    "on": "#1A1200",
-    "line": "rgba(244,235,218,.16)"
+ {
+  "name": "القهوة",
+  "kicker": "Portofino",
+  "sub": "",
+  "theme": {
+   "bg": "#1B1710",
+   "ink": "#F4EBDA",
+   "muted": "#BBA880",
+   "accent": "#D1A85C",
+   "on": "#1A1200",
+   "line": "rgba(244,235,218,.16)"
+  },
+  "items": [
+   {
+    "name": "قهوة بالبندق",
+    "en": "Hazelnut Coffee",
+    "desc": "قهوة على كيفك",
+    "price": 25,
+    "photo": "photos/01.jpg",
+    "draft": true
    },
-   "items": [
-    {
-     "name": "قهوة بالبندق",
-     "en": "Hazelnut Coffee",
-     "desc": "قهوة على كيفك",
-     "price": 25,
-     "photo": "photos/01.jpg",
-     "draft": true
-    },
-    {
-     "name": "مشروب المعلم",
-     "desc": "الصبح وبالليل",
-     "photo": "photos/02.jpg"
-    },
-    {
-     "name": "قهوة هتحبها",
-     "photo": "photos/03.jpg"
-    }
-   ]
-  }
- ]
+   {
+    "name": "مشروب المعلم",
+    "desc": "الصبح وبالليل",
+    "photo": "photos/02.jpg",
+    "price": 60
+   },
+   {
+    "name": "قهوة هتحبها",
+    "photo": "photos/03.jpg",
+    "price": 45
+   }
+  ]
+ }
+]
 };
 </script>
 
@@ -342,7 +344,8 @@ window.MENU = {
 
   <div class="wrap menu" id="menu"></div>
 
-  <footer class="foot wrap">
+  <section style="max-width:900px;margin:18px auto;padding:22px 18px;border-radius:16px;background:#efe6d6;color:#3a2f22"><h2 style="margin:0 0 10px;font-size:20px">الأسعار دي أسعار تجريبية</h2><p style="margin:0;line-height:1.9;font-size:15px">الأصناف والأسعار المكتوبة فوق أمثلة للعرض بس، ومش أسعار رسمية من المكان. المنيو الحقيقي وأسعاره بيجي من صاحب المكان نفسه - كلمنا على واتساب وهنبعتلك المنيو الرسمي، وأول ما يوصلنا بنستبدل الصفحة بالأسعار الحقيقية.</p></section>
+<footer class="foot wrap">
     <div class="foot-card" id="foot"></div>
   </footer>
 </main>
